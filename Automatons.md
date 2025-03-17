@@ -11,7 +11,7 @@ Key Functions C++
 Key SQL Tables
 * `/sql/automaton_abilities.sql`
 
-Automaton Attachments
+Automaton Attachments (that grant abilities)
 * Upon equipping an ability attachment (like Flashbulb which is implemented), the attachment is subscribed to the `AUTOMATON_ATTACHMENT_CHECK` event listener with a function to execute when the event occurs.
 * `/src/map/ai/controllers/automaton_controller.cpp` -> `DoCombatTick` has a `TryAction` block that calls `TryAttachment`.
 * `TryAttachment` calls any listeners currently subscribed to `AUTOMATON_ATTACHMENT_CHECK`.
